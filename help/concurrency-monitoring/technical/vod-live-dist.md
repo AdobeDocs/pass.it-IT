@@ -4,11 +4,9 @@ description: Come distinguere tra VOD e contenuti live nel monitoraggio della co
 exl-id: 51ba686a-7c1f-4403-9e8e-cd247bf9e345
 source-git-commit: ed340643e807d786638d59f9bf07d73b7f909a72
 workflow-type: tm+mt
-source-wordcount: '221'
+source-wordcount: '226'
 ht-degree: 0%
-
 ---
-
 # Procedura: Distinguere tra VOD e contenuti live nel monitoraggio della concorrenza {#dist-vod-live}
 
 **Q:** il servizio di monitoraggio della concorrenza è in grado di distinguere tra il tipo di contenuto riprodotto (contenuto live e video on-demand)?
